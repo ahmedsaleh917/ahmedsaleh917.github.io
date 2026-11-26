@@ -7,14 +7,12 @@
 <meta name="description" content="صفاء الروح - رفيقك اليومي إلى الطمأنينة. تطبيق إسلامي شامل يجمع القرآن، الأذكار، المواقيت، ومسابقات معرفية ممتعة.">
 <meta name="keywords" content="تطبيق إسلامي, المصحف الشريف, مواقيت الصلاة, الأذكار, حصن المسلم, مسابقات دينية, عالم صفاء, تحدي المعرفة, تطبيق صفاء الروح, قرآن كريم, تفسير الأحلام, الرقية الشرعية, صحيح البخاري, العاب اسلامية, صفاء الروح, SabriFX">
 
-<!-- خطوط فاخرة -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  /* لوحة الألوان الفاخرة: أبيض وأخضر بترولي وذهبي */
   --bg-white: #ffffff;
   --bg-off-white: #f8faf9;
   --petro-dark: #063335;
@@ -44,15 +42,12 @@ body {
   line-height: 1.6;
 }
 
-/* ═══════════════════════════════════════════
-   🌟 الخلفية الفاخرة (تدرجات ناعمة ونقوش)
-   ═══════════════════════════════════════════ */
 .bg-container {
   position: fixed;
   inset: 0;
   z-index: -1;
   overflow: hidden;
-  background: 
+  background:
     radial-gradient(circle at 10% 10%, rgba(197, 160, 89, 0.05) 0%, transparent 40%),
     radial-gradient(circle at 90% 90%, rgba(10, 76, 79, 0.05) 0%, transparent 40%),
     linear-gradient(180deg, var(--bg-white) 0%, var(--bg-off-white) 100%);
@@ -66,9 +61,6 @@ body {
   background-size: 40px 40px;
 }
 
-/* ═══════════════════════════════════════════
-   🏗️ التخطيط العام
-   ═══════════════════════════════════════════ */
 .container {
   max-width: 900px;
   margin: 0 auto;
@@ -78,7 +70,6 @@ body {
   align-items: center;
 }
 
-/* 🏷️ شعار البراند */
 .brand-header {
   width: 100%;
   text-align: center;
@@ -97,9 +88,6 @@ body {
   position: relative;
 }
 
-/* ═══════════════════════════════════════════
-   🎯 قسم الهيرو (Hero Section)
-   ═══════════════════════════════════════════ */
 .hero {
   text-align: center;
   margin-bottom: 50px;
@@ -117,6 +105,7 @@ body {
   background: var(--bg-white);
   border-radius: 28px;
   box-shadow: 0 10px 30px rgba(10, 76, 79, 0.1), 0 0 0 2px var(--gold-light);
+  animation: floatLogo 4s ease-in-out infinite;
 }
 
 .logo {
@@ -131,10 +120,6 @@ body {
   0% { transform: translateY(0); }
   50% { transform: translateY(-6px); }
   100% { transform: translateY(0); }
-}
-
-.logo-wrapper {
-  animation: floatLogo 4s ease-in-out infinite;
 }
 
 .app-name {
@@ -165,7 +150,6 @@ body {
   line-height: 1.8;
 }
 
-/* ⭐ زر التحميل الفاخر */
 .btn-download {
   display: inline-flex;
   align-items: center;
@@ -215,9 +199,6 @@ body {
   font-weight: 600;
 }
 
-/* ═══════════════════════════════════════════
-   📱 معرض الصور (Screenshots)
-   ═══════════════════════════════════════════ */
 .section-title {
   font-family: 'Reem Kufi', sans-serif;
   font-size: 24px;
@@ -282,9 +263,6 @@ body {
   display: block;
 }
 
-/* ═══════════════════════════════════════════
-   ✨ الأقسام والميزات (Features)
-   ═══════════════════════════════════════════ */
 .features-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
@@ -352,9 +330,6 @@ body {
   font-weight: 500;
 }
 
-/* ═══════════════════════════════════════════
-   🆕 ما الجديد (What's New)
-   ═══════════════════════════════════════════ */
 .whats-new {
   background: linear-gradient(135deg, var(--petro-main), var(--petro-dark));
   border-radius: 24px;
@@ -399,9 +374,6 @@ body {
   color: var(--gold-light);
 }
 
-/* ═══════════════════════════════════════════
-   🦶 الفوتر (Footer)
-   ═══════════════════════════════════════════ */
 footer {
   text-align: center;
   padding: 40px 20px 20px;
@@ -435,39 +407,38 @@ footer .brand {
 </head>
 <body>
 
-<!-- 🌟 الخلفية الفاخرة -->
 <div class="bg-container">
   <div class="pattern-overlay"></div>
 </div>
 
 <div class="container">
-  
-  <!-- 🏷️ البراند العلوي -->
+
   <div class="brand-header">
     Brand by <span class="brand-name">SabriFX</span>
   </div>
 
-  <!-- 🎯 القسم الرئيسي -->
   <header class="hero">
-    <!-- استخدام أيقونة التطبيق icon1.png -->
     <div class="logo-wrapper">
       <img src="images/icon1.png" alt="صفاء الروح" class="logo">
     </div>
-    
+
     <h1 class="app-name">صفاء الروح</h1>
     <p class="app-desc">
       رفيقك اليومي إلى الطمأنينة. تطبيق إسلامي شامل يجمع القرآن، الأذكار، المواقيت، ومسابقات معرفية اجتماعية ممتعة.
     </p>
 
-    <!-- ⭐ زر التحميل (تم تحديثه لـ v1.2) -->
-    <a href="https://github.com/ahmedsaleh917/ahmedsaleh917.github.io/releases/download/v1.2/safa-alrouh-v1.2.apk" class="btn-download">
-      <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 2v2h16v-2H4z"/></svg>
-      تحميل التطبيق الآن
+    <!-- التحميل يتم مباشرة من صفحة التطبيق الرسمية في Huawei AppGallery -->
+    <a href="https://appgallery.huawei.com/app/C117505845?sharePrepath=ag&amp;locale=ar_SA&amp;source=appshare&amp;subsource=C117505845&amp;shareTo=com.android.chrome&amp;shareFrom=appmarket&amp;shareIds=00bcdf81e95f4c248576b10df02d09f3_com.android.chrome&amp;callType=SHARE"
+       class="btn-download"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="تحميل صفاء الروح من متجر هواوي AppGallery">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 2v2h16v-2H4z"/></svg>
+      تحميل من متجر هواوي
     </a>
-    <div class="version-tag">آخر إصدار: v1.2 (النسخة النهائية)</div>
+    <div class="version-tag">متوفر الآن على Huawei AppGallery</div>
   </header>
 
-  <!-- 📱 معرض الصور (Screenshots) -->
   <h2 class="section-title">📸 لقطات من التطبيق</h2>
   <div class="screenshots-section">
     <div class="screenshots-scroll">
@@ -481,7 +452,6 @@ footer .brand {
     </div>
   </div>
 
-  <!-- 🆕 قسم ما الجديد (تم تحديثه لـ v1.2) -->
   <div class="whats-new">
     <h2>🎉 جديد في هذا الإصدار (v1.2)</h2>
     <p>
@@ -494,9 +464,8 @@ footer .brand {
     </p>
   </div>
 
-  <!-- ✨ الأقسام والميزات -->
   <h2 class="section-title">✨ كنوز التطبيق</h2>
-  
+
   <div class="features-grid">
     <div class="feat-card">
       <div class="feat-icon">📖</div>
@@ -540,7 +509,6 @@ footer .brand {
     </div>
   </div>
 
-  <!-- 🦶 الفوتر -->
   <footer>
     <div>تصميم وتطوير</div>
     <div class="brand">Ahmed Saleh Bahada · SabriFX</div>
